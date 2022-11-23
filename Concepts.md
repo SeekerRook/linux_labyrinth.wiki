@@ -31,8 +31,8 @@ w -> write (allows you to change content of a file)
 x -> execute (allows you to run the file as a program)
 we can change permissions of a file using chmods
 
-## pipes and terminal operators
-Pipes are used to redirect text (outputs from one command to another)
+##terminal operators
+Operators are used to redirect text (outputs from one command to another)
 ``|`` -> use output as input for another command 
 ``>>`` -> append output to file
 ``>`` -> send output to file 
@@ -59,7 +59,7 @@ out2
 
 ```
  (more : [[#cat]])
-Operators are used to run many commands in one line
+Operators are also used to run many commands in one line
 `&` -> run commands in parallel
 `;` -> run commands sequentially
 `&&` -> run second if first succeeds
