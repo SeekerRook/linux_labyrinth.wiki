@@ -157,7 +157,7 @@ file1 file2 file3
 ```
 
 ## chmod
-change [[#permissions]] of file
+change [permissions](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#permissions) of file
 you can use `-` to remove a permission or `+` to add a permission
 for examlpe to add executable permission:
 ```
