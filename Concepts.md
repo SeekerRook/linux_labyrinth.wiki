@@ -1,7 +1,7 @@
 # Concepts
 ## Terminal
 In Linux systems, the terminal (used as a placeholder for the terms "terminal" "console" and "shell". For the difference and proper use click [here](https://www.linuxbabe.com/command-line/linux-terminal)) is a way to communicate with your computer using commands. It has some build in commands and also packages bundled in your os for many uses. you can also install new packages or write your own programms.
-To run a command you type the name of the command and hit enter. then you see the result on the terminal. To run a command not installed in your system [PATH](http://www.linfo.org/path_env_var.html)  you have to run it using the full path of the app (see [[#directories]] beloiw).
+To run a command you type the name of the command and hit enter. then you see the result on the terminal. To run a command not installed in your system [PATH](http://www.linfo.org/path_env_var.html)  you have to run it using the full path of the app (see [directories](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#directories) below).
 	
 ## directories
 Directories = Folders.
@@ -11,7 +11,7 @@ there are also basic directories
 ~-> the home directory
 / -> the root directory
 	this is the start (root) of the filesystem. Everything else is a directory inside this directory. 
-	This means deleting this or overwriting its content deletes EVERYTHING! (known meme is to make someone run `sudo rm -rf /`. We hope in the end you can figure out what this does ([dont try this !!)](https://youtu.be/D4fzInlyYQo))(more : [[#rm]] [[#switches]] [[#sudo]] [[#man]])
+	This means deleting this or overwriting its content deletes EVERYTHING! (known meme is to make someone run `sudo rm -rf /`. We hope in the end you can figure out what this does ([dont try this !!)](https://youtu.be/D4fzInlyYQo))(more : [rm](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#rm) [switches](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#switches) [sudo](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#sudo) [man](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#man))
 
 	
 
@@ -22,7 +22,7 @@ Then :
 .. -> ~/folder1 -> /home/kali/folder1
 . -> ../folder2 -> /home/kali/folder1/folder2
 
-So when we run something using ./command what we actually do is type the path of the file, and if it can be executed as a program it will run. See more about it in [[#permissions]] below. To run commands from every directory we have to add them in our[ PATH](http://www.linfo.org/path_env_var.html)
+So when we run something using ./command what we actually do is type the path of the file, and if it can be executed as a program it will run. See more about it in [permissions](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#permissions) below. To run commands from every directory we have to add them in our[ PATH](http://www.linfo.org/path_env_var.html)
 
 ## permissions
 there are 3 permissions:
@@ -31,7 +31,7 @@ w -> write (allows you to change content of a file)
 x -> execute (allows you to run the file as a program)
 we can change permissions of a file using chmods
 
-##terminal operators
+## terminal operators
 Operators are used to redirect text (outputs from one command to another)
 ``|`` -> use output as input for another command 
 ``>>`` -> append output to file
@@ -58,7 +58,7 @@ out1
 out2
 
 ```
- (more : [[#cat]])
+ (more : [cat](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#cat))
 Operators are also used to run many commands in one line
 `&` -> run commands in parallel
 `;` -> run commands sequentially
@@ -71,15 +71,15 @@ All files that start with . are hidden files
 
 ## switches
 Are used as options for commands.
-**Usually** start with a - if they are one letter and -- if they arewords
+**Usually** start with a - if they are one letter and -- if they are words
 For example
 `ls` -> shows content of file
 `ls -a` -> shows content of file including hidden files
 	same as `ls --all`
 `ls -l` -> shows content of file in a list
 `ls -la` -> shows content of file in a list including hidden files
-You can find the options of a command using [[#man]]
- (more : [[#ls]])
+You can find the options of a command using [man](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#man)
+ (more : [ls](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#ls))
 ## sudo 
 Used to run commands as root (same as Administrator on windows).
 for example 
