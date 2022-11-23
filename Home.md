@@ -2,13 +2,13 @@
 
 ## [Concepts](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts)
 [Workshop Slides](https://docs.google.com/presentation/d/12F30KNnoFUrfppavBFR3SGQkljWqJn3NDC9T1O55Y3s/edit?usp=sharing)
-- terminal
-- directories
-- permissions
-- terminal operators
-- files
-- arguments and switches
-- users
+- [terminal](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#terminal)
+- [directories](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#directories)
+- [permissions](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#permissions)
+- [terminal operators](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#terminal-operators) 
+- [files](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#files)
+- [arguments and switches](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#switches) 
+- [users](https://github.com/SeekerRook/linux_labyrinth/wiki/Concepts#users)
 
 ## [Commands](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands)
 - [man](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#man) -> show options of a file (manual)
@@ -31,8 +31,8 @@
 - [grep](https://github.com/SeekerRook/linux_labyrinth/wiki/Commands#grep)  -> find string in file
 
 ## [Python](https://github.com/SeekerRook/linux_labyrinth/wiki/Python)
-- comments
-- printing
-- strings
-- for loop
+- [comments](https://github.com/SeekerRook/linux_labyrinth/wiki/Python#comments)
+- [printing](https://github.com/SeekerRook/linux_labyrinth/wiki/Python#printing)
+- [strings](https://github.com/SeekerRook/linux_labyrinth/wiki/Python#strings)
+- [for loop](https://github.com/SeekerRook/linux_labyrinth/wiki/Python#for-loop)
 
