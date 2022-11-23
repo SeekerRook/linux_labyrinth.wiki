@@ -223,7 +223,7 @@ diff-2
 
 
 ## man
-shows the "manual" of a command. Most commands also accept the switch `--help` or `-h` (see [[#switches]]), although for many `man` is more complete 
+shows the "manual" of a command. Most commands also accept the switch `--help` or `-h` (see [switches](switches)), although for many `man` is more complete 
 ```
 > man ls
   
