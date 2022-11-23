@@ -1,6 +1,6 @@
 # Index
 
-## Concepts
+## [[Concepts]]
 - terminal
 - directories
 - permissions
@@ -9,7 +9,7 @@
 - arguments and switches
 - users
 
-## Commands
+## [[Commands]]
 - man -> show options of a file (manual)
 - echo -> print to the terminal
 - pwd -> show working directory
@@ -29,7 +29,7 @@
 - find -> find file in directory and subdirectories
 - grep  -> find string in file
 
-## Python
+## [[Python]]
 - comments
 - printing
 - strings
