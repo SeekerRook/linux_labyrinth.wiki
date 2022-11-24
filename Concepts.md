@@ -41,7 +41,8 @@ Operators are used to redirect text (outputs from one command to another)
 > command1
 out1
 
-> command2 out1
+> command2 
+: out1
 out2
 
 > command1 | command 2
